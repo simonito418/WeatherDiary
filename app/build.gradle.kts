@@ -6,6 +6,10 @@ android {
     namespace = "kz.atu.irsaliev.weatherdiary"
     compileSdk {
         version = release(37)
+
+        buildFeatures {
+            viewBinding = true
+        }
     }
 
     defaultConfig {
