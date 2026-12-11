@@ -1,3 +1,22 @@
 <resources>
-    <string name="app_name">WeatherDiary</string>
+    <string name="app_name">Ауа райы күнделігі</string>
+
+    <string name="title_add_city">Қала қосу</string>
+    <string name="title_city_detail">Болжам</string>
+    <string name="title_note_edit">Ескертпе</string>
+    <string name="title_settings">Баптаулар</string>
+
+    <string name="menu_settings">Баптаулар</string>
+    <string name="cd_add_city">Қала қосу</string>
+
+    <string name="placeholder_main">Таңдаулы қалалар әлі жоқ</string>
+    <string name="placeholder_city_added">Қала қосылды: %1$s</string>
+    <string name="placeholder_settings">Температура бірлігі осында болады</string>
+
+    <string name="detail_city_label">Қала: %1$s</string>
+    <string name="note_city_label">Қала ID: %1$d</string>
+
+    <string name="btn_open_detail_test">Қаланы ашу (сынақ)</string>
+    <string name="btn_add_test">Қосу (сынақ)</string>
+    <string name="btn_open_note">Ескертпе қосу</string>
 </resources>
